@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Taller1</string>
+    <string name="titulo">Aplicacion Taller</string>
+    <string name="h">HOME</string>
+    <string name="tituloHome">HOME</string>
+    <string name="botonVolver">VOLVER</string>
+    <string name="biografia">I’m a Computer Science student with a strong interest in backend development, da
+        tabases, and cybersecurity. I focus on building practical solutions by combining</string>
+    <string name="nombre">Jean Carlos Cuenca</string>
+</resources>
