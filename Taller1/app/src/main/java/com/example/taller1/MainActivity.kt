@@ -42,5 +42,8 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnCalculadora).setOnClickListener {
             startActivity(Intent(this, Calculadora::class.java))
         }
+        findViewById<Button>(R.id.btnGps).setOnClickListener {
+            startActivity(Intent(this, Gps::class.java))
+        }
     }
 }

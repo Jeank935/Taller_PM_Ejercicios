@@ -108,6 +108,12 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
             android:text="Calculadora" />
+        <Button
+            android:id="@+id/btnGps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="GPS" />
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
