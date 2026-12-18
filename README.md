@@ -25,6 +25,10 @@ Taller práctico de Plataformas Móviles sobre interfaces en Android Studio con 
 3. Cuando aparezcan la latitud y la longitud, pulsa **Guardar**. La app registra la fecha y hora del guardado, junto con el formulario, en la base local `medidores.db`.
 4. Abre **Ver historial** para consultar el código y la fecha de cada registro, del más reciente al más antiguo.
 
+| Registro de medidor | Historial de medidores |
+| :---: | :---: |
+| <img src="entregables/evidencias/registro-medidor.jpg" alt="Formulario de registro con las coordenadas del medidor" width="280"> | <img src="entregables/evidencias/historial-medidores.jpg" alt="Historial con el código y la fecha de cada medidor" width="280"> |
+
 ## Capturas en el emulador
 
 La aplicación se ejecutó en emuladores de Android Studio con API 37.
